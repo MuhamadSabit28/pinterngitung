@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bimbel Pinter Ngitung - Belajar Matematika Jadi Mudah</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        
+        .hero-bg {
+            background: linear-gradient(135deg, #4A90E2 0%, #357ABD 100%);
+        }
+        
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(74, 144, 226, 0.15);
+        }
+        
+        .faq-item {
+            transition: all 0.3s ease;
+        }
+        
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        
+        .faq-answer.active {
+            max-height: 200px;
+        }
+        
+        .scroll-smooth {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 scroll-smooth">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <div class="w-8 h-8 bg-blue-500 rounded-lg flex items-center justify-center mr-3">
+                            
+                            <span class="text-white font-bold text-lg">
+                                <img src="asset/images/logo.png">
+                            </span>
+                        </div>
+                        <span class="font-bold text-xl text-gray-900">Pinter Ngitung</span>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#home" class="text-gray-700 hover:text-blue-500 px-3 py-2 text-sm font-medium">Beranda</a>
+                        <a href="#program" class="text-gray-700 hover:text-blue-500 px-3 py-2 text-sm font-medium">Program</a>
+                        <a href="#harga" class="text-gray-700 hover:text-blue-500 px-3 py-2 text-sm font-medium">Harga</a>
+                        <a href="#tentang" class="text-gray-700 hover:text-blue-500 px-3 py-2 text-sm font-medium">Tentang</a>
+                        <button class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors">
+                            Daftar Sekarang
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg pt-20 pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="text-white">
+                    <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-6">
+                        Belajar Matematika Jadi Lebih Mudah dan Menyenangkan
+                    </h1>
+                    <p class="text-xl mb-8 text-blue-100">
+                        Bimbel Pinter Ngitung membantu siswa SD–SMA menguasai Matematika dengan metode interaktif dan tutor berpengalaman.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="bg-white text-blue-500 hover:bg-gray-100 px-8 py-3 rounded-lg font-semibold text-lg transition-colors">
+                            Daftar Sekarang
+                        </button>
+                        <button class="border-2 border-white text-white hover:bg-white hover:text-blue-500 px-8 py-3 rounded-lg font-semibold text-lg transition-colors">
+                            Coba Gratis
+                        </button>
+                    </div>
+                </div>
+                <div class="flex justify-center">
+                    <div class="relative">
+                        <svg width="400" height="300" viewBox="0 0 400 300" class="w-full max-w-md">
+                            <!-- Background circle -->
+                            <circle cx="200" cy="150" r="120" fill="rgba(255,255,255,0.1)" />
+                            
+                            <!-- Books -->
+                            <rect x="150" y="120" width="60" height="8" rx="2" fill="#FFD700" />
+                            <rect x="155" y="110" width="50" height="8" rx="2" fill="#FF6B6B" />
+                            <rect x="160" y="100" width="40" height="8" rx="2" fill="#4ECDC4" />
+                            
+                            <!-- Calculator -->
+                            <rect x="120" y="160" width="40" height="50" rx="4" fill="#2C3E50" />
+                            <rect x="125" y="165" width="30" height="15" rx="2" fill="#34495E" />
+                            <circle cx="130" cy="185" r="3" fill="#95A5A6" />
+                            <circle cx="140" cy="185" r="3" fill="#95A5A6" />
+                            <circle cx="150" cy="185" r="3" fill="#95A5A6" />
+                            <circle cx="130" cy="195" r="3" fill="#95A5A6" />
+                            <circle cx="140" cy="195" r="3" fill="#95A5A6" />
+                            <circle cx="150" cy="195" r="3" fill="#95A5A6" />
+                            
+                            <!-- Mathematical symbols -->
+                            <text x="250" y="130" font-family="Arial" font-size="24" fill="white" font-weight="bold">+</text>
+                            <text x="270" y="160" font-family="Arial" font-size="24" fill="white" font-weight="bold">×</text>
+                            <text x="240" y="190" font-family="Arial" font-size="24" fill="white" font-weight="bold">=</text>
+                            
+                            <!-- Student figure -->
+                            <circle cx="200" cy="200" r="15" fill="#FDBCB4" />
+                            <rect x="190" y="215" width="20" height="30" rx="10" fill="#4A90E2" />
+                            <rect x="185" y="225" width="8" height="20" rx="4" fill="#FDBCB4" />
+                            <rect x="207" y="225" width="8" height="20" rx="4" fill="#FDBCB4" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Keunggulan -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Mengapa Memilih Pinter Ngitung?</h2>
+                <p class="text-xl text-gray-600">Keunggulan yang membuat kami berbeda</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center card-hover bg-white p-6 rounded-xl">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">👨‍🏫</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Tutor Berpengalaman</h3>
+                    <p class="text-gray-600">Pengajar lulusan PTN terbaik dengan pengalaman mengajar 5+ tahun</p>
+                </div>
+                <div class="text-center card-hover bg-white p-6 rounded-xl">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">🎮</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Metode Interaktif</h3>
+                    <p class="text-gray-600">Pembelajaran dengan gamifikasi dan teknologi modern yang menyenangkan</p>
+                </div>
+                <div class="text-center card-hover bg-white p-6 rounded-xl">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">📖</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Kurikulum Sekolah</h3>
+                    <p class="text-gray-600">Materi disesuaikan dengan kurikulum terbaru dan standar nasional</p>
+                </div>
+                <div class="text-center card-hover bg-white p-6 rounded-xl">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">📊</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Progress Report</h3>
+                    <p class="text-gray-600">Laporan perkembangan belajar siswa setiap bulan untuk orang tua</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Belajar -->
+    <section id="program" class="py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Program Belajar</h2>
+                <p class="text-xl text-gray-600">Pilih program sesuai jenjang pendidikan</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="card-hover bg-white border border-gray-200 rounded-xl p-8">
+                    <div class="text-center mb-6">
+                        <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-3xl">🎯</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">SD</h3>
+                        <p class="text-gray-600 mt-2">Kelas 1-6</p>
+                    </div>
+                    <h4 class="font-semibold text-lg mb-3">Dasar Matematika & Logika</h4>
+                    <ul class="text-gray-600 space-y-2 mb-6">
+                        <li>• Operasi hitung dasar</li>
+                        <li>• Geometri sederhana</li>
+                        <li>• Pecahan dan desimal</li>
+                        <li>• Pemecahan masalah</li>
+                    </ul>
+                    <button class="w-full bg-green-500 hover:bg-green-600 text-white py-3 rounded-lg font-semibold transition-colors">
+                        Pilih Program SD
+                    </button>
+                </div>
+                
+                <div class="card-hover bg-white border border-gray-200 rounded-xl p-8">
+                    <div class="text-center mb-6">
+                        <div class="w-20 h-20 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-3xl">📐</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">SMP</h3>
+                        <p class="text-gray-600 mt-2">Kelas 7-9</p>
+                    </div>
+                    <h4 class="font-semibold text-lg mb-3">Aljabar, Geometri, Statistika</h4>
+                    <ul class="text-gray-600 space-y-2 mb-6">
+                        <li>• Persamaan linear</li>
+                        <li>• Teorema Pythagoras</li>
+                        <li>• Fungsi dan grafik</li>
+                        <li>• Peluang dan statistik</li>
+                    </ul>
+                    <button class="w-full bg-blue-500 hover:bg-blue-600 text-white py-3 rounded-lg font-semibold transition-colors">
+                        Pilih Program SMP
+                    </button>
+                </div>
+                
+                <div class="card-hover bg-white border border-gray-200 rounded-xl p-8">
+                    <div class="text-center mb-6">
+                        <div class="w-20 h-20 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-3xl">🏆</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">SMA</h3>
+                        <p class="text-gray-600 mt-2">Kelas 10-12</p>
+                    </div>
+                    <h4 class="font-semibold text-lg mb-3">Persiapan UTBK & Olimpiade</h4>
+                    <ul class="text-gray-600 space-y-2 mb-6">
+                        <li>• Kalkulus dan limit</li>
+                        <li>• Trigonometri lanjut</li>
+                        <li>• Matriks dan vektor</li>
+                        <li>• Soal-soal UTBK</li>
+                    </ul>
+                    <button class="w-full bg-purple-500 hover:bg-purple-600 text-white py-3 rounded-lg font-semibold transition-colors">
+                        Pilih Program SMA
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimoni -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Testimoni Siswa</h2>
+                <p class="text-xl text-gray-600">Apa kata mereka tentang Pinter Ngitung</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-pink-200 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-xl">👧</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Sari Dewi</h4>
+                            <p class="text-gray-600 text-sm">Siswa SMP Kelas 8</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">"Sekarang matematika jadi pelajaran favorit saya! Cara mengajarnya seru dan mudah dipahami."</p>
+                    <div class="flex text-yellow-400 mt-3">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-blue-200 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-xl">👦</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Budi Santoso</h4>
+                            <p class="text-gray-600 text-sm">Siswa SMA Kelas 12</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">"Berkat bimbel ini, nilai UTBK matematika saya naik drastis. Terima kasih Pinter Ngitung!"</p>
+                    <div class="flex text-yellow-400 mt-3">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-green-200 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-xl">👩</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Ibu Maya</h4>
+                            <p class="text-gray-600 text-sm">Orang Tua Siswa</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">"Anak saya yang tadinya takut matematika, sekarang malah excited belajar. Progress reportnya juga detail."</p>
+                    <div class="flex text-yellow-400 mt-3">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Harga & Paket -->
+    <section id="harga" class="py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Harga & Paket Belajar</h2>
+                <p class="text-xl text-gray-600">Pilih paket yang sesuai dengan kebutuhan</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="card-hover bg-white border border-gray-200 rounded-xl p-8">
+                    <div class="text-center mb-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Paket Harian</h3>
+                        <div class="text-3xl font-bold text-blue-500 mb-1">Rp 50.000</div>
+                        <p class="text-gray-600">per sesi (2 jam)</p>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>1 sesi pembelajaran</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Materi sesuai kurikulum</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Latihan soal</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Konsultasi tutor</span>
+                        </li>
+                    </ul>
+                    <button class="w-full border-2 border-blue-500 text-blue-500 hover:bg-blue-500 hover:text-white py-3 rounded-lg font-semibold transition-colors">
+                        Pilih Paket
+                    </button>
+                </div>
+                
+                <div class="card-hover bg-white border-2 border-blue-500 rounded-xl p-8 relative">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                        <span class="bg-blue-500 text-white px-4 py-1 rounded-full text-sm font-semibold">Terpopuler</span>
+                    </div>
+                    <div class="text-center mb-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Paket Bulanan</h3>
+                        <div class="text-3xl font-bold text-blue-500 mb-1">Rp 800.000</div>
+                        <p class="text-gray-600">per bulan (8 sesi)</p>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>8 sesi pembelajaran</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Progress report bulanan</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Akses materi online</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Konsultasi unlimited</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Try out bulanan</span>
+                        </li>
+                    </ul>
+                    <button class="w-full bg-blue-500 hover:bg-blue-600 text-white py-3 rounded-lg font-semibold transition-colors">
+                        Pilih Paket
+                    </button>
+                </div>
+                
+                <div class="card-hover bg-white border border-gray-200 rounded-xl p-8">
+                    <div class="text-center mb-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Paket Intensif</h3>
+                        <div class="text-3xl font-bold text-blue-500 mb-1">Rp 2.000.000</div>
+                        <p class="text-gray-600">per 3 bulan (30 sesi)</p>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>30 sesi pembelajaran</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Tutor personal</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Garansi nilai naik</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Simulasi ujian</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Sertifikat kelulusan</span>
+                        </li>
+                    </ul>
+                    <button class="w-full border-2 border-blue-500 text-blue-500 hover:bg-blue-500 hover:text-white py-3 rounded-lg font-semibold transition-colors">
+                        Pilih Paket
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang Kami -->
+    <section id="tentang" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-900 mb-6">Tentang Pinter Ngitung</h2>
+                    <div class="mb-8">
+                        <h3 class="text-xl font-semibold mb-3">Visi</h3>
+                        <p class="text-gray-700 mb-6">Menjadi lembaga bimbingan belajar matematika terdepan yang menghasilkan siswa-siswa berprestasi dan mencintai matematika.</p>
+                        
+                        <h3 class="text-xl font-semibold mb-3">Misi</h3>
+                        <ul class="text-gray-700 space-y-2">
+                            <li>• Memberikan pembelajaran matematika yang berkualitas dan menyenangkan</li>
+                            <li>• Mengembangkan metode pembelajaran inovatif dan interaktif</li>
+                            <li>• Membantu siswa mencapai prestasi akademik terbaik</li>
+                            <li>• Membangun karakter siswa yang percaya diri dalam matematika</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="flex justify-center">
+                    <div class="bg-white p-8 rounded-xl shadow-lg">
+                        <svg width="300" height="200" viewBox="0 0 300 200" class="w-full">
+                            <!-- Classroom scene -->
+                            <rect x="0" y="0" width="300" height="200" fill="#F8F9FA" />
+                            
+                            <!-- Whiteboard -->
+                            <rect x="20" y="20" width="120" height="80" fill="#2C3E50" stroke="#34495E" stroke-width="2" />
+                            <text x="80" y="45" font-family="Arial" font-size="14" fill="white" text-anchor="middle">2x + 5 = 15</text>
+                            <text x="80" y="65" font-family="Arial" font-size="14" fill="white" text-anchor="middle">x = 5</text>
+                            <text x="80" y="85" font-family="Arial" font-size="12" fill="#4ECDC4" text-anchor="middle">✓ Benar!</text>
+                            
+                            <!-- Teacher -->
+                            <circle cx="160" cy="60" r="12" fill="#FDBCB4" />
+                            <rect x="150" y="72" width="20" height="25" fill="#4A90E2" />
+                            <rect x="145" y="80" width="8" height="15" fill="#FDBCB4" />
+                            <rect x="167" y="80" width="8" height="15" fill="#FDBCB4" />
+                            
+                            <!-- Students -->
+                            <circle cx="200" cy="120" r="10" fill="#FDBCB4" />
+                            <rect x="192" y="130" width="16" height="20" fill="#E74C3C" />
+                            
+                            <circle cx="240" cy="120" r="10" fill="#FDBCB4" />
+                            <rect x="232" y="130" width="16" height="20" fill="#27AE60" />
+                            
+                            <circle cx="220" cy="150" r="10" fill="#FDBCB4" />
+                            <rect x="212" y="160" width="16" height="20" fill="#F39C12" />
+                            
+                            <!-- Desks -->
+                            <rect x="190" y="140" width="25" height="15" fill="#8B4513" />
+                            <rect x="230" y="140" width="25" height="15" fill="#8B4513" />
+                            <rect x="210" y="170" width="25" height="15" fill="#8B4513" />
+                            
+                            <!-- Happy faces -->
+                            <text x="200" y="115" font-size="8" fill="#2C3E50">😊</text>
+                            <text x="240" y="115" font-size="8" fill="#2C3E50">😊</text>
+                            <text x="220" y="145" font-size="8" fill="#2C3E50">😊</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-16">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Pertanyaan Umum</h2>
+                <p class="text-xl text-gray-600">Jawaban untuk pertanyaan yang sering ditanyakan</p>
+            </div>
+            <div class="space-y-4">
+                <div class="faq-item bg-white border border-gray-200 rounded-lg">
+                    <button class="w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50" onclick="toggleFAQ(0)">
+                        <span class="font-semibold text-gray-900">Apakah bisa belajar online dan offline?</span>
+                        <span class="faq-icon text-gray-500">+</span>
+                    </button>
+                    <div class="faq-answer px-6 pb-4">
+                        <p class="text-gray-700">Ya, kami menyediakan kedua opsi. Untuk pembelajaran online menggunakan platform video conference dengan fitur whiteboard interaktif. Untuk offline, tersedia di lokasi bimbel dengan protokol kesehatan yang ketat.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item bg-white border border-gray-200 rounded-lg">
+                    <button class="w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50" onclick="toggleFAQ(1)">
+                        <span class="font-semibold text-gray-900">Bagaimana cara mendaftar?</span>
+                        <span class="faq-icon text-gray-500">+</span>
+                    </button>
+                    <div class="faq-answer px-6 pb-4">
+                        <p class="text-gray-700">Pendaftaran sangat mudah! Klik tombol "Daftar Sekarang", isi formulir pendaftaran, pilih paket yang diinginkan, dan lakukan pembayaran. Tim kami akan menghubungi Anda dalam 1x24 jam untuk konfirmasi jadwal.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item bg-white border border-gray-200 rounded-lg">
+                    <button class="w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50" onclick="toggleFAQ(2)">
+                        <span class="font-semibold text-gray-900">Apakah ada garansi belajar?</span>
+                        <span class="faq-icon text-gray-500">+</span>
+                    </button>
+                    <div class="faq-answer px-6 pb-4">
+                        <p class="text-gray-700">Untuk paket intensif, kami memberikan garansi peningkatan nilai. Jika dalam 3 bulan nilai tidak naik minimal 20 poin, kami akan memberikan 1 bulan pembelajaran gratis tambahan.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item bg-white border border-gray-200 rounded-lg">
+                    <button class="w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50" onclick="toggleFAQ(3)">
+                        <span class="font-semibold text-gray-900">Berapa lama durasi setiap sesi pembelajaran?</span>
+                        <span class="faq-icon text-gray-500">+</span>
+                    </button>
+                    <div class="faq-answer px-6 pb-4">
+                        <p class="text-gray-700">Setiap sesi pembelajaran berlangsung selama 2 jam dengan istirahat 15 menit di tengah. Untuk siswa SD, durasi dapat disesuaikan menjadi 1.5 jam agar lebih optimal.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-blue-500 rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-white font-bold text-xl">📚</span>
+                        </div>
+                        <span class="font-bold text-2xl">Pinter Ngitung</span>
+                    </div>
+                    <p class="text-gray-300 mb-6 max-w-md">
+                        Bimbel matematika terpercaya yang membantu siswa SD-SMA menguasai matematika dengan metode pembelajaran yang menyenangkan dan efektif.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">
+                            <span class="text-2xl">📘</span>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">
+                            <span class="text-2xl">📱</span>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">
+                            <span class="text-2xl">📺</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold text-lg mb-4">Kontak</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <span class="mr-2">📱</span>
+                            <span class="text-gray-300">+62 85161811328</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="mr-2">📞</span>
+                            <span class="text-gray-300">(021) 1234-5678</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="mr-2">✉️</span>
+                            <span class="text-gray-300">pinterngitung@gmail.com</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="font-semibold text-lg mb-4">Alamat</h3>
+                    <div class="text-gray-300">
+                        <p>Jl. Banaran Rt 01 Rw 04</p>
+                        <p>Ds. Gandrungmangu</p>
+                        <p>Cilacap 53254</p>
+                        <p class="mt-3">
+                            <span class="mr-2">🕒</span>
+                            Senin - Sabtu: 08:00 - 20:00
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-400">
+                    © 2024 Bimbel Pinter Ngitung. Semua hak cipta dilindungi.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Toggle Function
+        function toggleFAQ(index) {
+            const faqItems = document.querySelectorAll('.faq-item');
+            const currentItem = faqItems[index];
+            const answer = currentItem.querySelector('.faq-answer');
+            const icon = currentItem.querySelector('.faq-icon');
+            
+            // Close all other FAQ items
+            faqItems.forEach((item, i) => {
+                if (i !== index) {
+                    const otherAnswer = item.querySelector('.faq-answer');
+                    const otherIcon = item.querySelector('.faq-icon');
+                    otherAnswer.classList.remove('active');
+                    otherIcon.textContent = '+';
+                }
+            });
+            
+            // Toggle current FAQ item
+            if (answer.classList.contains('active')) {
+                answer.classList.remove('active');
+                icon.textContent = '+';
+            } else {
+                answer.classList.add('active');
+                icon.textContent = '−';
+            }
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Button click handlers
+        document.querySelectorAll('button').forEach(button => {
+            if (button.textContent.includes('Daftar') || button.textContent.includes('Coba Gratis') || button.textContent.includes('Pilih')) {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    alert('Terima kasih atas minat Anda! Fitur pendaftaran akan segera tersedia. Silakan hubungi kami melalui WhatsApp di +62 812-3456-7890 untuk informasi lebih lanjut.');
+                });
+            }
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9891f3db8512b5e7',t:'MTc1OTU1MjMxNy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
